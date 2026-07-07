@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Secrets & licenses
+license.key
+*.key
+.env
+.env.*
+
+# Large binaries & runtime
+*.exe
+vc_redist.x64.exe
+
+# Logs & runtime output
+*.log
+_hc_*_log.txt
+测试结果/
+
+# IDE / local
+.claude/
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store

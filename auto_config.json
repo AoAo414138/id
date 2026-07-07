@@ -1,0 +1,13 @@
+{
+  "system": {
+    "cpu_cores": 20,
+    "memory_gb": 63.9
+  },
+  "recommended": {
+    "procs": 10,
+    "threads": 1200,
+    "max_uses": 4,
+    "total_concurrency": 12000
+  },
+  "command": "python check_appleid_create.py 邮箱.txt --threads 1200 --procs 10 --max-uses 4 --proxy YOUR_PROXY -o 结果.txt"
+}

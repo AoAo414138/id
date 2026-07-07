@@ -1,0 +1,124 @@
+{
+  "levels": [
+    {
+      "concurrency": 4,
+      "samples": 8,
+      "ok": 8,
+      "fail": 0,
+      "success_rate": 1.0,
+      "net_fail_rate": 0.0,
+      "rate503_rate": 0.0,
+      "lat_avg": 3.675,
+      "lat_p50": 3.629,
+      "lat_p90": 4.68,
+      "fail_kinds": {}
+    },
+    {
+      "concurrency": 8,
+      "samples": 16,
+      "ok": 16,
+      "fail": 0,
+      "success_rate": 1.0,
+      "net_fail_rate": 0.0,
+      "rate503_rate": 0.0,
+      "lat_avg": 3.347,
+      "lat_p50": 3.131,
+      "lat_p90": 5.196,
+      "fail_kinds": {}
+    },
+    {
+      "concurrency": 12,
+      "samples": 24,
+      "ok": 23,
+      "fail": 1,
+      "success_rate": 0.9583,
+      "net_fail_rate": 0.0,
+      "rate503_rate": 0.0417,
+      "lat_avg": 3.263,
+      "lat_p50": 3.003,
+      "lat_p90": 4.454,
+      "fail_kinds": {
+        "503限流": 1
+      }
+    },
+    {
+      "concurrency": 16,
+      "samples": 32,
+      "ok": 32,
+      "fail": 0,
+      "success_rate": 1.0,
+      "net_fail_rate": 0.0,
+      "rate503_rate": 0.0,
+      "lat_avg": 3.791,
+      "lat_p50": 3.609,
+      "lat_p90": 5.839,
+      "fail_kinds": {}
+    },
+    {
+      "concurrency": 24,
+      "samples": 48,
+      "ok": 46,
+      "fail": 2,
+      "success_rate": 0.9583,
+      "net_fail_rate": 0.0208,
+      "rate503_rate": 0.0208,
+      "lat_avg": 3.08,
+      "lat_p50": 3.031,
+      "lat_p90": 4.229,
+      "fail_kinds": {
+        "503限流": 1,
+        "网络/TLS/代理": 1
+      }
+    },
+    {
+      "concurrency": 32,
+      "samples": 64,
+      "ok": 60,
+      "fail": 4,
+      "success_rate": 0.9375,
+      "net_fail_rate": 0.0312,
+      "rate503_rate": 0.0312,
+      "lat_avg": 3.724,
+      "lat_p50": 3.282,
+      "lat_p90": 5.726,
+      "fail_kinds": {
+        "503限流": 2,
+        "网络/TLS/代理": 2
+      }
+    },
+    {
+      "concurrency": 48,
+      "samples": 96,
+      "ok": 91,
+      "fail": 5,
+      "success_rate": 0.9479,
+      "net_fail_rate": 0.0312,
+      "rate503_rate": 0.0208,
+      "lat_avg": 3.422,
+      "lat_p50": 3.203,
+      "lat_p90": 4.889,
+      "fail_kinds": {
+        "503限流": 2,
+        "网络/TLS/代理": 3
+      }
+    },
+    {
+      "concurrency": 64,
+      "samples": 128,
+      "ok": 126,
+      "fail": 2,
+      "success_rate": 0.9844,
+      "net_fail_rate": 0.0,
+      "rate503_rate": 0.0156,
+      "lat_avg": 3.606,
+      "lat_p50": 3.298,
+      "lat_p90": 5.057,
+      "fail_kinds": {
+        "503限流": 2
+      }
+    }
+  ],
+  "recommend_max": 64,
+  "recommend_safe": 51,
+  "knee_at": null
+}
