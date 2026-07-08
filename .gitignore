@@ -33,3 +33,4 @@ _hc_*_log.txt
 Thumbs.db
 Desktop.ini
 .DS_Store
+.venv/
